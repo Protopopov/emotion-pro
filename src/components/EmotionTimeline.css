@@ -1,0 +1,87 @@
+.timeline-section {
+    width: 100%;
+    max-width: 800px;
+    margin-top: 2rem;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 1.5rem;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.timeline-section h3 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+    color: #ccc;
+    text-align: left;
+}
+
+.timeline-scroll {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 1rem;
+    scrollbar-width: thin;
+    scrollbar-color: #646cff rgba(0, 0, 0, 0.1);
+}
+
+.timeline-scroll::-webkit-scrollbar {
+    height: 6px;
+}
+
+.timeline-scroll::-webkit-scrollbar-thumb {
+    background: #646cff;
+    border-radius: 3px;
+}
+
+.timeline-track {
+    display: flex;
+    align-items: flex-end;
+    gap: 1.5rem;
+    padding: 0 1rem;
+    min-height: 80px;
+}
+
+.timeline-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    animation: slide-in 0.3s ease-out;
+}
+
+.timeline-emoji {
+    font-size: 2.5rem;
+    cursor: help;
+    transition: transform 0.2s;
+}
+
+.timeline-emoji:hover {
+    transform: scale(1.2);
+}
+
+.timeline-time {
+    font-size: 0.7rem;
+    color: #888;
+    white-space: nowrap;
+}
+
+.timeline-placeholder {
+    color: #555;
+    font-style: italic;
+    width: 100%;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+@keyframes slide-in {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
